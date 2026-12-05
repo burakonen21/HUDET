@@ -1,0 +1,419 @@
+.card {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+.footer {
+    background-color: #23395d;
+    color: white;
+    padding: 45px 8% 15px;
+    margin-top: 60px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-bottom: 30px;
+}
+
+.footer-about {
+    flex: 2;
+    min-width: 250px;
+}
+
+.footer-links,
+.footer-social {
+    flex: 1;
+    min-width: 160px;
+}
+
+.footer h3 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer h4 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.footer p {
+    color: #d5dce8;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.footer a {
+    display: block;
+    color: #d5dce8;
+    text-decoration: none;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: white;
+    padding-left: 5px;
+}
+
+.footer-social i {
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #526780;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+/* Mobil uyumluluk */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer {
+        padding: 35px 6% 15px;
+    }
+}
+.card {
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.card-body {
+    text-align: center;
+    padding: 20px;
+}
+
+.card-title {
+    color: #23395d;
+    font-weight: bold;
+}
+/* GENEL SAYFA TASARIMI */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #263449;
+
+    /* Hareketli arka plan */
+    background: linear-gradient(
+        -45deg,
+        #f5f3ec,
+        #e9edf5,
+        #f8f7f2,
+        #e6ebf3
+    );
+
+    background-size: 400% 400%;
+    animation: arkaplanHareket 18s ease infinite;
+}
+
+@keyframes arkaplanHareket {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ANA JUMBOTRON KARTI */
+.jumbotron {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.90);
+    border: 1px solid #dce2eb;
+    border-left: 6px solid #23395d;
+    border-radius: 20px;
+
+    box-shadow: 0 12px 35px rgba(25, 43, 70, 0.10);
+}
+
+/* LOGO / GÖRSEL */
+.jumbotron img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+
+    border-radius: 50%;
+    border: 5px solid #ffffff;
+
+    box-shadow: 0 8px 25px rgba(35, 57, 93, 0.20);
+}
+
+/* JUMBOTRON AÇIKLAMA */
+.aciklama {
+    flex: 1;
+    text-align: left;
+}
+
+.aciklama h1 {
+    color: #23395d;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.aciklama p {
+    color: #526780;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* BAŞLIKLAR */
+h1,
+h2,
+h3,
+h4 {
+    color: #23395d;
+    font-weight: 700;
+}
+
+h2 {
+    margin-bottom: 25px;
+}
+
+/* INSTAGRAM VE DİĞER KARTLAR */
+.card {
+    max-width: 500px;
+    margin: 25px auto;
+
+    background: #ffffff;
+    border: 1px solid #dce2eb;
+    border-radius: 16px;
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(35, 57, 93, 0.09);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 32px rgba(35, 57, 93, 0.16);
+}
+
+/* KART GÖRSELLERİ */
+.card-img-top {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* KART AÇIKLAMASI */
+.card-body {
+    padding: 22px;
+}
+
+.card-title {
+    color: #23395d;
+    font-weight: 700;
+}
+
+.card-text {
+    color: #526780;
+    line-height: 1.7;
+}
+
+/* BUTONLAR */
+.btn {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #23395d;
+    border-color: #23395d;
+}
+
+.btn-primary:hover {
+    background: #d4aa55;
+    border-color: #d4aa55;
+    color: #172b49;
+}
+
+/* BÖLÜM AYIRICI */
+.ayirici {
+    width: 80px;
+    height: 4px;
+    margin: 15px auto 30px;
+
+    background: #d4aa55;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 70px;
+    padding: 45px 25px 15px;
+
+    color: #e9edf5;
+    background: linear-gradient(135deg, #172b49, #23395d);
+
+    border-top: 4px solid #d4aa55;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-about,
+.footer-links,
+.footer-social {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer h4 {
+    color: #e5bd70;
+    margin-bottom: 18px;
+}
+
+.footer p {
+    color: #d2dbea;
+    line-height: 1.8;
+}
+
+.footer a {
+    display: block;
+    width: fit-content;
+    margin-bottom: 10px;
+
+    color: #d2dbea;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #e5bd70;
+}
+
+.footer-social a {
+    display: inline-block;
+    margin-right: 15px;
+    font-size: 22px;
+}
+
+.footer-bottom {
+    margin-top: 35px;
+    padding-top: 18px;
+
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+    color: #b9c6d8;
+    font-size: 14px;
+}
+.footer-about h3 {
+    color: #e5bd70 !important;
+}
+
+/* TABLET VE TELEFON UYUMLULUĞU */
+@media (max-width: 768px) {
+    .jumbotron {
+        flex-direction: column;
+        text-align: center;
+        margin: 25px 15px;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .jumbotron img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .aciklama {
+        text-align: center;
+    }
+
+    .aciklama h1 {
+        font-size: 26px;
+    }
+
+    .aciklama p {
+        font-size: 15px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .card {
+        margin: 20px 10px;
+    }
+}
+
+/* HAREKET AZALTMA TERCİHİ */
+@media (prefers-reduced-motion: reduce) {
+    body {
+        animation: none;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .card,
+    .btn {
+        transition: none;
+    }
+}
